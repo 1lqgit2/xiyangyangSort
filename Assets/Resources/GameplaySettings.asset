@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 40a8313b47064e26bcdb60e81b588bc9, type: 3}
+  m_Name: GameplaySettings
+  m_EditorClassIdentifier: 
+  levels:
+  - {fileID: 1787075173821263785, guid: 886edff2e0bda084182ffbb3f9d424b1, type: 3}
+  - {fileID: 6071380708052559763, guid: 2a198359fe4256a448907d1d2a4feafe, type: 3}
+  - {fileID: 2616699916123703468, guid: fc1ef59af12cb9f4aa8bf8cbe3503144, type: 3}
+  - {fileID: 7635964890783214419, guid: 5e53a995f119dee468dcb8c33b4b813e, type: 3}
+  - {fileID: 2104877700414907501, guid: ae63cf376641c784899cd183001c9a41, type: 3}
+  - {fileID: 1792706487292469326, guid: 3b1b313861190ae4f94b2a636191801d, type: 3}
+  - {fileID: 6802789144630151348, guid: d3e2dedb8c19f184696af9aa6269be3b, type: 3}
+  - {fileID: 6719832935040841032, guid: a28167a59a274ea40a040f38a6edfaac, type: 3}
+  - {fileID: 3591731228367844991, guid: 303db24dab7d4aa458e04dc5dae86525, type: 3}
+  - {fileID: 7336739958097441548, guid: 677aee1912cb9104ab9c490fd8503314, type: 3}
+  - {fileID: 1057328250935959663, guid: 6362a11c00dfdbd4ca9cb7868dfc5023, type: 3}
+  - {fileID: 9156341471768023482, guid: afab923f1ca10ca48b1a53dfb38b8c92, type: 3}
+  - {fileID: 1584353967419276562, guid: 602f03be4f2a2c548afe7bc4f76d66b9, type: 3}
+  - {fileID: 3743770769492306421, guid: f05f3b7818564c64aa3eb75b7979fdd4, type: 3}
+  - {fileID: 1178143393623877347, guid: 923709b5d97b463488c849fd1ace195d, type: 3}
+  - {fileID: 7601492071368061668, guid: 1ab3dc61485bd5641881bea3af9ba923, type: 3}
+  - {fileID: 3363807979454138532, guid: 162b26dcd4b128041a41fcbf42b98d3e, type: 3}
+  - {fileID: 6543751607336656821, guid: 762b82172cf945f4aad76de506df20d0, type: 3}
+  - {fileID: 5441336303851893001, guid: 4faec788949c43b49a8018e6fcc2713c, type: 3}
+  - {fileID: 728498872500493215, guid: 2cde936360da4dc409e43d1150adc65a, type: 3}
+  grayDeathColor: {r: 0.103773594, g: 0.103773594, b: 0.103773594, a: 1}
+  grayDeathDuration: 0.3
+  grayCorpseLifetime: 2
